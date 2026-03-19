@@ -1,0 +1,14 @@
+# Database files
+*.db
+*.sqlite
+*.sql.bak
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Backup and logs
+*.log
+backup/
